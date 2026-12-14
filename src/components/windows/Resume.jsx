@@ -6,7 +6,7 @@ const Resume = () => {
   return (
       <MacWindow>
           <div className="resume-window">
-              <iframe src="./Resume.pdf" frameborder="0"></iframe>
+              <iframe src="./Resume.pdf"></iframe>
           </div>
     </MacWindow>
   )
