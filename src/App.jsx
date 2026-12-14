@@ -7,6 +7,7 @@ import Github from './components/windows/Github'
 import Note from './components/windows/Note'
 import Resume from './components/windows/Resume'
 import Spotify from './components/windows/Spotify'
+import Cli from './components/windows/Cli'
 
 const App = () => {
   return (
@@ -19,6 +20,7 @@ const App = () => {
       <Resume />
       
       <Spotify></Spotify>
+      <Cli></Cli>
       
     </main>
   )

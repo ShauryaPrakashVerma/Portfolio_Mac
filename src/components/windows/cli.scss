@@ -1,0 +1,18 @@
+.cli-window {
+  height: 100%;
+
+  div[name="react-console-emulator"] {
+    height: 100%;
+  }
+
+  div[name="react-console-emulator__content"] > div:nth-child(-n + 13) {
+    color: #7dd3fc;
+    font-weight: 500;
+  }
+
+  div[name="react-console-emulator__content"] > div:first-child {
+    color: #facc15;
+    font-size: 16px;
+    font-weight: 700;
+  }
+}

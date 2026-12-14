@@ -12,7 +12,7 @@ const GitCard = ({ data = {id: 1, image: "", title:"", description:"", tags:[], 
             <p>{data.description}</p>
             <div className="tags">
                 {
-                    data.tags.map(tag => <p className='tag'>{ tag}</p>)
+                    data.tags.map((tag, index) => <p className='tag' key={index}>{ tag}</p>)
                 }
             </div>
 
@@ -32,7 +32,7 @@ const Github = () => {
       <MacWindow>
           <div className="cards">
               {githubData.map(project => {
-                  return <GitCard data={project}/>
+                  return <GitCard key={project.id} data={project}/>
               })}
           </div>
     </MacWindow>
