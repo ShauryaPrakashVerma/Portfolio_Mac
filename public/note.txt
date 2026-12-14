@@ -1,0 +1,223 @@
+/**
+ * @file: profile.config.ts
+ * @author: Shaurya Prakash Verma
+ * @summary: Computer Science Engineering (AI & ML) student focused on
+ *           full-stack development, applied AI, and Python engineering.
+ */
+
+// --------------------------------------------------
+// 1. CORE DEPENDENCIES & SKILLS
+// --------------------------------------------------
+
+const TECH_STACK = {
+  programmingLanguages: [
+    "Python",
+    "JavaScript",
+  ],
+  frontend: [
+    "React",
+    "Tailwind CSS",
+  ],
+  backend: [
+    "Django",
+    "Flask",
+    "FastAPI",
+    "Streamlit",
+  ],
+  aiAndGenAI: [
+    "RAG",
+    "LLMs",
+    "LangGraph",
+  ],
+  databases: [
+    "MySQL",
+    "SQLite",
+    "PostgreSQL",
+  ],
+  dataAndML: [
+    "NumPy",
+    "Pandas",
+    "Matplotlib",
+    "Scikit-learn",
+  ],
+  cloudAndDevOps: [
+    "GCP",
+    "GitHub Actions",
+    "Docker",
+    "CI/CD Pipelines",
+  ],
+  tools: [
+    "Git",
+    "GitHub",
+  ],
+};
+
+// --------------------------------------------------
+// 2. PROFESSIONAL EXPERIENCE
+// --------------------------------------------------
+
+class ProfessionalHistory {
+  /**
+   * @period July 2026 - September 2026
+   * @location Gurugram, Haryana
+   */
+  public BluesapLabs(): Experience {
+    const role = "Trainee Engineer";
+
+    const responsibilities = [
+      "Worked on API and event-driven integrations using REST APIs, webhooks, JSON payloads, and authentication.",
+      "Implemented and tested webhook-based event flows for receiving and processing incoming messaging events, including API responses and failure cases.",
+      "Worked with observability and AIOps workflows, analyzing centralized logs and monitoring data to identify anomalies, correlate alerts, and investigate root causes.",
+    ];
+
+    return { role, responsibilities };
+  }
+}
+
+// --------------------------------------------------
+// 3. SELECTED PROJECTS
+// --------------------------------------------------
+
+interface Project {
+  name: string;
+  description: string;
+  technologies: string[];
+  highlights: string[];
+}
+
+const projects: Project[] = [
+  {
+    name: "Toasted Thoughts - Full-Stack Blogging Platform",
+    description: "A full-stack blogging platform built with Django.",
+    technologies: ["Python", "Django", "SQLite"],
+    highlights: [
+      "Implemented role-based access control with Admin, Manager, Editor, and Author roles using Django Groups and Permissions.",
+      "Built CRUD operations, authentication, commenting, media uploads, and role-specific dashboards.",
+      "Added prepopulated slugs, search, pagination, and recent posts.",
+    ],
+  },
+  {
+    name: "Retrieval Augmented AI Portfolio Assistant",
+    description: "A RAG chatbot that retrieves information from a curated knowledge base and generates context-aware responses using Groq LLM.",
+    technologies: ["Python", "RAG", "Embeddings", "Vector Search", "Groq LLM"],
+    highlights: [
+      "Implemented document ingestion, chunking, embeddings, and vector-based semantic retrieval to identify relevant context for user queries.",
+      "Designed prompts to combine retrieved context with user queries and generate structured responses, with streaming LLM outputs.",
+      "Integrated the retrieval and generation pipeline with an interactive interface for querying projects, skills, and experience.",
+    ],
+  },
+  {
+    name: "Pymorsed - Morse Code Processing Library",
+    description: "An open-source Python package for Morse-code audio encoding and decoding, published on PyPI.",
+    technologies: ["Python", "pytest", "GitHub Actions", "PyPI"],
+    highlights: [
+      "Achieved more than 1.5K downloads.",
+      "Developed CLI encoding and decoding, configurable audio generation, WAV decoding, waveform visualization, playback, and audio export.",
+      "Designed a modular architecture with 6+ core modules following Python packaging standards.",
+      "Developed and executed 25+ unit tests, achieving 81% code coverage with automated validation using pytest and GitHub Actions CI.",
+    ],
+  },
+  {
+    name: "Dynamic Timed Traffic Lights System",
+    description: "An adaptive traffic signal control system for four intersections using reinforcement-learning-based optimization.",
+    technologies: ["Python", "Reinforcement Learning", "TraCI", "SUMO", "SUMO2Unity"],
+    highlights: [
+      "Developed an adaptive traffic signal system controlling four intersections using a Deep Q-Learning-based optimization approach.",
+      "Integrated TraCI, SUMO2Unity, and SUMO (Simulation of Urban Mobility) for simulation.",
+      "Designed a TraCI-based traffic control environment with state, action, and reward mechanisms to calculate vehicle wait times.",
+    ],
+  },
+];
+
+// --------------------------------------------------
+// 4. COMPETITIVE ACHIEVEMENTS & OPEN SOURCE
+// --------------------------------------------------
+
+const achievements = [
+  {
+    event: "GirlScript Summer of Code (GSSoC) 2026",
+    recognition: "Selected as a contributor in the AI Agents track.",
+    highlights: ["Merged multiple pull requests across multiple repositories."],
+  },
+  {
+    event: "LeetCode",
+    recognition: "Solved 200+ problems.",
+    highlights: ["Contest rating: 1550+."],
+  },
+  {
+    event: "Smart India Hackathon (SIH)",
+    recognition: "Reached the pre-final round as part of a team.",
+    highlights: ["Contributed to the development of Krishi-Chain."],
+  },
+  {
+    event: "Game Development",
+    recognition: "Participated in game jams and developed games through rapid prototyping.",
+    highlights: [],
+  },
+];
+
+// --------------------------------------------------
+// 5. ACADEMIC BACKGROUND
+// --------------------------------------------------
+
+const education = [
+  {
+    institution: "Galgotias College of Engineering and Technology",
+    degree: "B.Tech in Computer Science Engineering (AI & ML)",
+    university: "AKTU",
+    cgpa: "7.02",
+    period: "2023 - 2027",
+  },
+  {
+    institution: "City Montessori Inter College",
+    degree: "Senior Secondary (12th)",
+    board: "ISC",
+    percentage: "95.5%",
+    year: "2022",
+  },
+  {
+    institution: "City Montessori Inter College",
+    degree: "High School (10th)",
+    board: "ICSE",
+    percentage: "96%",
+    year: "2020",
+  },
+];
+
+// --------------------------------------------------
+// 6. VOCATIONAL TRAINING
+// --------------------------------------------------
+
+const training = [
+  {
+    program: "Artificial Intelligence and Machine Learning",
+    provider: "Pregrad",
+    period: "December 2023 - March 2024",
+  },
+  {
+    program: "Google Cloud Generative AI",
+    provider: "Smartbridge",
+    period: "June 2025 - August 2025",
+  },
+];
+
+// --------------------------------------------------
+// 7. PROFILE
+// --------------------------------------------------
+
+const profile = {
+  name: "Shaurya Prakash Verma",
+  headline: "Computer Science Engineering Student | AI & ML | Python | Full-Stack Development",
+  email: "shauryapv@gmail.com",
+  github: "ShauryaPrakashVerma",
+  education: "B.Tech CSE (AI & ML), 2023 - 2027",
+  interests: [
+    "Applied AI and Generative AI",
+    "AI Agents and RAG Systems",
+    "Backend and Full-Stack Development",
+    "Python Tooling and Open Source",
+    "Reinforcement Learning",
+  ],
+};
+
+export { TECH_STACK, ProfessionalHistory, projects, achievements, education, training, profile };

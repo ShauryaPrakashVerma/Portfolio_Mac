@@ -56,4 +56,13 @@
   .main-content {
     height: 100%;
   }
+
+  *::-webkit-scrollbar{
+    width: 8px;
+  }
+
+  *::-webkit-scrollbar-thumb{
+    background-color: rgb(90, 88, 88);
+    border-radius: 8px;
+  }
 }
