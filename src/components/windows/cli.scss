@@ -1,8 +1,10 @@
 .cli-window {
-  height: 100%;
+  height: calc(100% - 32px);
 
   div[name="react-console-emulator"] {
     height: 100%;
+    min-height: 0 !important;
+    overflow-y: auto;
   }
 
   div[name="react-console-emulator__content"] > div:nth-child(-n + 13) {
